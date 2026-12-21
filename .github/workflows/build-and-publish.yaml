@@ -6,7 +6,7 @@ on:
 
 jobs:
   build-and-publish:
-    uses: statens-pensjonskasse/public-actions-library/.github/workflows/build-library-maven.yaml@4bbd47023c53914a01c3a99ee4a6b4703cafb143 # v0.3.10
+    uses: statens-pensjonskasse/public-actions-library/.github/workflows/build-library-maven.yaml@9280de9aefe1508ce28e2320e653a58a1f2e0294 # v0.3.12
     permissions:
       contents: write
       packages: write
